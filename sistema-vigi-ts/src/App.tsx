@@ -3,7 +3,6 @@ import { supabase } from './supabaseClient'
 import { LayoutDashboard, Users, History, LogOut, PlusCircle, LogIn, Clock } from 'lucide-react'
 
 // --- 1. CONTRATOS (Interfaces) ---
-// Definimos o formato dos dados para o TypeScript não reclamar
 interface Usuario {
   id: number;
   nome: string;
@@ -14,8 +13,6 @@ interface Acesso {
   id: number;
   created_at: string;
   tipo: string;
-  // O Supabase pode trazer o usuário aninhado.
-  // Colocamos 'any' aqui para facilitar e evitar erros chatos de tipagem estrita agora
   usuarios: any; 
 }
 
@@ -227,7 +224,7 @@ export default function App() {
   )
 }
 
-// --- COMPONENTES AUXILIARES (Agora eles estão aqui no final!) ---
+// --- COMPONENTES AUXILIARES ---
 
 function BotaoMenu({ icone, texto, ativo, onClick }: any) {
   return (
