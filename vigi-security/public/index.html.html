@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vigi Security - Proteja o que mais importa</title>
+    <meta name="description" content="Soluções de segurança residencial e comercial com monitoramento 24/7. Câmeras, alarmes e mais.">
+    <style>
+        /* Reset e estilos globais */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; background: #f4f4f4; }
+        a { text-decoration: none; color: #007bff; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* Header */
+        header { background: #003366; color: white; padding: 10px 0; position: fixed; width: 100%; z-index: 100; }
+        header .container { display: flex; justify-content: space-between; align-items: center; }
+        nav ul { list-style: none; display: flex; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; transition: color 0.3s; }
+        nav ul li a:hover { color: #ffcc00; }
+        .btn { background: #ffcc00; color: #003366; padding: 10px 20px; border: none; cursor: pointer; transition: background 0.3s; }
+        .btn:hover { background: #e6b800; }
+
+        /* Seções */
+        section { padding: 80px 0; min-height: 100vh; }
+        #home { background: url('https://via.placeholder.com/1200x600?text=Casa+Segura') no-repeat center/cover; color: white; text-align: center; }
+        #home h1 { font-size: 3em; margin-bottom: 20px; }
+        #home p { font-size: 1.2em; margin-bottom: 30px; }
+        #produtos { background: white; }
+        .produto { display: inline-block; width: 30%; margin: 1%; text-align: center; border: 1px solid #ddd; padding: 20px; }
+        #servicos { background: #f9f9f9; }
+        #sobre { background: white; }
+        #contato { background: #003366; color: white; }
+        #blog { background: #f4f4f4; }
+
+        /* Formulário */
+        form { max-width: 600px; margin: 0 auto; }
+        form input, form textarea { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; }
+        form button { width: 100%; }
+
+        /* Footer */
+        footer { background: #222; color: white; text-align: center; padding: 20px 0; }
+        footer .social { margin-top: 10px; }
+        footer .social a { margin: 0 10px; }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            nav ul { flex-direction: column; }
+            .produto { width: 100%; }
+        }
+
+        /* Animações */
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h2>Vigi Security</h2>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home">
+        <div class="container">
+            <h1>Proteja o que mais importa</h1>
+            <p>Monitoramento 24/7, instalação rápida e soluções personalizadas para sua segurança.</p>
+            <button class="btn">Solicitar Orçamento</button>
+        </div>
+    </section>
+
+    <section id="produtos" class="container fade-in">
+        <h2>Produtos em Destaque</h2>
+        <div class="produto">
+            <img src="https://via.placeholder.com/300x200?text=Camera" alt="Câmera de Segurança">
+            <h3>Câmera HD</h3>
+            <p>Visão noturna e gravação em nuvem. R$ 299,99</p>
+            <button class="btn">Comprar</button>
+        </div>
+        <div class="produto">
+            <img src="https://via.placeholder.com/300x200?text=Alarme" alt="Sistema de Alarme">
+            <h3>Sistema de Alarme</h3>
+            <p>Detecção de intrusão com alerta móvel. R$ 499,99</p>
+            <button class="btn">Comprar</button>
+        </div>
+        <div class="produto">
+            <img src="https://via.placeholder.com/300x200?text=Sensor" alt="Sensores">
+            <h3>Sensores Inteligentes</h3>
+            <p>Controle remoto via app. R$ 199,99</p>
+            <button class="btn">Comprar</button>
+        </div>
+    </section>
+
+    <section id="servicos" class="container fade-in">
+        <h2>Nossos Serviços</h2>
+        <p>Oferecemos instalação profissional, manutenção preventiva e monitoramento remoto.</p>
+        <ul>
+            <li>Instalação rápida em até 24h</li>
+            <li>Suporte 24/7</li>
+            <li>Consultoria personalizada</li>
+        </ul>
+        <button class="btn">Agendar Visita</button>
+    </section>
+
+    <section id="sobre" class="container fade-in">
+        <h2>Sobre Nós</h2>
+        <p>Vigi Security é líder em soluções de segurança há 10 anos, protegendo mais de 10.000 clientes.</p>
+        <p>Missão: Garantir paz de espírito com tecnologia avançada.</p>
+    </section>
+
+    <section id="contato" class="container fade-in">
+        <h2>Contato</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Nome" required>
+            <input type="email" placeholder="E-mail" required>
+            <input type="tel" placeholder="Telefone" required>
+            <textarea placeholder="Mensagem" rows="5" required></textarea>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+        <p>Endereço: Rua Exemplo, 123 - São Paulo, SP | Telefone: (11) 99999-9999</p>
+    </section>
+
+    <section id="blog" class="container fade-in">
+        <h2>Blog</h2>
+        <article>
+            <h3>Dicas para Segurança Residencial</h3>
+            <p>Aprenda a proteger sua casa com câmeras inteligentes...</p>
+            <a href="#">Leia mais</a>
+        </article>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Vigi Security. Todos os direitos reservados.</p>
+            <div class="social">
+                <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Animações de fade-in ao rolar
+        const sections = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        });
+        sections.forEach(section => observer.observe(section));
+
+        // Formulário de contato (simulado)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mensagem enviada! (Em produção, integre com backend)');
+            console.log('Dados do formulário:', new FormData(this));
+        });
+    </script>
+</body>
+</html>

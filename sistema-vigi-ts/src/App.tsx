@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { supabase } from './supabaseClient'
-import { LayoutDashboard, Users, History, LogOut, PlusCircle, CheckCircle, LogIn, Clock } from 'lucide-react'
+import { LayoutDashboard, Users, History, LogOut, PlusCircle, LogIn, Clock } from 'lucide-react'
 
 // --- 1. CONTRATOS (Interfaces) ---
 // Definimos o formato dos dados para o TypeScript não reclamar
